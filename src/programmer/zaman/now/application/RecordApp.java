@@ -1,0 +1,16 @@
+package programmer.zaman.now.application;
+
+import programmer.zaman.now.data.LoginRequest;
+
+public class RecordApp {
+    static void main() {
+
+        LoginRequest loginRequest = new LoginRequest("eko", "rahasia");
+        System.out.println(loginRequest.username());
+        System.out.println(loginRequest.password());
+
+        System.out.println(new LoginRequest());
+        System.out.println(new LoginRequest("eko"));
+        System.out.println(new LoginRequest("eko", "rahasia"));
+    }
+}
